@@ -1,0 +1,881 @@
+{
+ "schema": "awesome-hub/tool@v3",
+ "domain": "audio-dev",
+ "generated": "2026-11-30",
+ "tools": [
+  {
+   "id": "lmms",
+   "name": "lmms",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/LMMS/lmms",
+    "homepage": "https://lmms.io"
+   },
+   "summary": {
+    "en": "Cross-platform music production software",
+    "zh-TW": "跨平台音樂製作軟體"
+   },
+   "tasks": [
+    "daw.app"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "GPL-2.0",
+    "name": "GPL-2.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 10750,
+    "last_push": "2026-11-29",
+    "created_at": "2014-01-09",
+    "latest_release": "v1.2.2",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "GPL-2.0",
+    "description": "Cross-platform music production software"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2025-01-27) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/LMMS/lmms",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2025-01-27) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/LMMS/lmms"
+  },
+  {
+   "id": "soundcraft",
+   "name": "soundcraft",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/storytold/soundcraft",
+    "homepage": "https://getartcraft.com/apps/soundcraft"
+   },
+   "summary": {
+    "en": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust",
+    "zh-TW": "用純 Rust 從頭寫的開源 DAW"
+   },
+   "tasks": [
+    "daw.app"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4620,
+    "last_push": "2026-11-29",
+    "created_at": "2026-10-07",
+    "latest_release": "v0.21.0",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "Apache-2.0",
+    "description": "SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-10-12) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/storytold/soundcraft",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-10-12) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/storytold/soundcraft"
+  },
+  {
+   "id": "opendaw",
+   "name": "openDAW",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/andremichelle/openDAW",
+    "homepage": "https://opendaw.studio"
+   },
+   "summary": {
+    "en": "openDAW is a next-generation web-based Digital Audio Workstation (DAW)",
+    "zh-TW": "新一代網頁版 DAW"
+   },
+   "tasks": [
+    "daw.app"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2491,
+    "last_push": "2026-11-27",
+    "created_at": "2025-02-18",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "AGPL-3.0",
+    "description": "openDAW is a next-generation web-based Digital Audio Workstation (DAW)"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-07-05) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/andremichelle/openDAW",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-07-05) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/andremichelle/openDAW"
+  },
+  {
+   "id": "radium",
+   "name": "radium",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/kmatheussen/radium",
+    "homepage": "https://radium.dog"
+   },
+   "summary": {
+    "en": "A graphical music editor. A next generation tracker.",
+    "zh-TW": "圖形化音樂編輯器，新一代 tracker"
+   },
+   "tasks": [
+    "daw.app"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "GPL-2.0",
+    "name": "GPL-2.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1099,
+    "last_push": "2026-11-29",
+    "created_at": "2011-10-24",
+    "latest_release": null,
+    "archived": false,
+    "language": "C++",
+    "license_detected": "GPL-2.0",
+    "description": "A graphical music editor. A next generation tracker."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-07-29) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/kmatheussen/radium",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-07-29) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/kmatheussen/radium"
+  },
+  {
+   "id": "waveform-playlist",
+   "name": "waveform-playlist",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/naomiaro/waveform-playlist",
+    "homepage": "https://naomiaro.github.io/waveform-playlist/"
+   },
+   "summary": {
+    "en": "Multitrack Web Audio editor and player with canvas waveform preview. Set cues, fades and shift multiple tracks in time. Record audio tracks or provide audio annotations. Export your mix to AudioBuffer",
+    "zh-TW": "多軌 Web Audio 編輯與播放器，有波形預覽、cue、淡入淡出與音軌移動"
+   },
+   "tasks": [
+    "daw.editor"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1699,
+    "last_push": "2026-11-30",
+    "created_at": "2013-02-12",
+    "latest_release": "transport-engine-improvements",
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "Multitrack Web Audio editor and player with canvas waveform preview. Set cues, fades and shift multiple tracks in time. Record audio tracks or provide audio annotations. Export your mix to AudioBuffer or WAV! Add effects from Tone.js. Project inspired by Audacity."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-11-20) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/naomiaro/waveform-playlist",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-11-20) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/naomiaro/waveform-playlist"
+  },
+  {
+   "id": "tuna",
+   "name": "tuna",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/Theodeus/tuna"
+   },
+   "summary": {
+    "en": "An audio effects library for the Web Audio API.",
+    "zh-TW": "Web Audio API 的音訊效果函式庫"
+   },
+   "tasks": [
+    "dsp.effects"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1834,
+    "last_push": "2026-04-06",
+    "created_at": "2012-11-07",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "none",
+    "description": "An audio effects library for the Web Audio API."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-04-22) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Theodeus/tuna",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-04-22) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/Theodeus/tuna"
+  },
+  {
+   "id": "awesome-musicdsp",
+   "name": "awesome-musicdsp",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/olilarkin/awesome-musicdsp"
+   },
+   "summary": {
+    "en": "A curated list of my favourite music DSP and audio programming resources",
+    "zh-TW": "音樂 DSP 與音訊程式設計資源精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3066,
+    "last_push": "2026-05-30",
+    "created_at": "2018-04-04",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "CC-BY-4.0",
+    "description": "A curated list of my favourite music DSP and audio programming resources"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-06-23) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/olilarkin/awesome-musicdsp",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-06-23) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/olilarkin/awesome-musicdsp"
+  },
+  {
+   "id": "openaudio",
+   "name": "OpenAudio",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/webprofusion/OpenAudio",
+    "homepage": "https://openaudio.webprofusion.com/"
+   },
+   "summary": {
+    "en": "A list of open source audio software projects (Apps, Plugins and Libraries). Please contribute more links or open source your own plugins.",
+    "zh-TW": "開源音訊軟體清單（應用程式、外掛與函式庫）"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC0-1.0",
+    "name": "CC0-1.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2837,
+    "last_push": "2026-11-28",
+    "created_at": "2016-06-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "CC0-1.0",
+    "description": "A list of open source audio software projects (Apps, Plugins and Libraries). Please contribute more links or open source your own plugins."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-07-23) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/webprofusion/OpenAudio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-07-23) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/webprofusion/OpenAudio"
+  },
+  {
+   "id": "awesome-audio-dsp",
+   "name": "awesome-audio-dsp",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/BillyDM/awesome-audio-dsp"
+   },
+   "summary": {
+    "en": "My curated list of audio DSP and plugin development resources (Github fork)",
+    "zh-TW": "音訊 DSP 與外掛開發資源精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "CC0-1.0",
+    "name": "CC0-1.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1481,
+    "last_push": "2026-10-08",
+    "created_at": "2020-11-22",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "CC0-1.0",
+    "description": "My curated list of audio DSP and plugin development resources (Github fork)"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2022-09-04) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/BillyDM/awesome-audio-dsp",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2022-09-04) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/BillyDM/awesome-audio-dsp"
+  },
+  {
+   "id": "awesome-juce",
+   "name": "awesome-juce",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/sudara/awesome-juce"
+   },
+   "summary": {
+    "en": "A curated list of JUCE modules, templates, plugins, oh my!",
+    "zh-TW": "JUCE 模組、範本與外掛精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1367,
+    "last_push": "2026-10-19",
+    "created_at": "2022-05-08",
+    "latest_release": null,
+    "archived": false,
+    "language": "Ruby",
+    "license_detected": "MIT",
+    "description": "A curated list of JUCE modules, templates, plugins, oh my!"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-04-24) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/sudara/awesome-juce",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-04-24) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev",
+    "video",
+    "motion",
+    "music",
+    "voice",
+    "agents"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/sudara/awesome-juce"
+  },
+  {
+   "id": "pamplejuce",
+   "name": "pamplejuce",
+   "kind": "starter-template",
+   "source": {
+    "repo": "https://github.com/sudara/pamplejuce",
+    "homepage": "https://melatonin.dev/manuals/pamplejuce"
+   },
+   "summary": {
+    "en": "A JUCE audio plugin template. JUCE 8, Catch2, Pluginval, macOS notarization, Azure Trusted Signing, Github Actions",
+    "zh-TW": "JUCE 音訊外掛範本：JUCE 8、Catch2、Pluginval、macOS 公證、GitHub Actions"
+   },
+   "tasks": [
+    "plugin.framework"
+   ],
+   "interfaces": [
+    "template"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 783,
+    "last_push": "2026-10-26",
+    "created_at": "2020-10-12",
+    "latest_release": "v0.0.1",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "MIT",
+    "description": "A JUCE audio plugin template. JUCE 8, Catch2, Pluginval, macOS notarization, Azure Trusted Signing, Github Actions"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2023-07-18) — new audio-dev list (t10u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/sudara/pamplejuce",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2023-07-18) — new audio-dev list (t10u)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/sudara/pamplejuce"
+  }
+ ]
+}
