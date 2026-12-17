@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "audio-dev",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "tools": [
   {
    "id": "lmms",
@@ -876,6 +876,357 @@
    "health": "active",
    "agent_score": 1,
    "url": "https://github.com/sudara/pamplejuce"
+  },
+  {
+   "id": "devicedaw",
+   "name": "Device",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/devicedaw/device",
+    "homepage": "https://devicedaw.github.io/"
+   },
+   "summary": {
+    "en": "Free, open-source cross-platform DAW with a real-time C++ audio engine and GPU-accelerated Rust UI.",
+    "zh-TW": "免費開源跨平台 DAW（Win／Mac／Linux）：即時 C++ 音訊引擎搭配 GPU 繪製的 Rust 介面"
+   },
+   "tasks": [
+    "daw.app"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 335,
+    "last_push": "2026-12-16",
+    "created_at": "2026-11-11",
+    "latest_release": "v0.5.0",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "AGPL-3.0",
+    "description": "A cross-platform digital audio workstation with a real-time C++ engine and a GPU-drawn Rust interface."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/devicedaw/device",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-02 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/devicedaw/device"
+  },
+  {
+   "id": "chimera-vocal-synth",
+   "name": "Chimera Vocal Synth",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/jamesondh/chimera-vocal-synth",
+    "homepage": "https://chimera.audio"
+   },
+   "summary": {
+    "en": "Physical-modeling vocal synthesizer (lungs, vocal folds, vocal tract) written in Rust/WASM for browser and VST3 — no samples or neural audio required.",
+    "zh-TW": "物理建模人聲合成器（模擬肺、聲帶與聲道），Rust／WASM 寫成，可在瀏覽器執行也提供 VST3 外掛，無需取樣或神經網路"
+   },
+   "tasks": [
+    "dsp.synthesis"
+   ],
+   "interfaces": [
+    "web-app",
+    "plugin"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 4220,
+    "last_push": "2026-12-17",
+    "created_at": "2026-11-05",
+    "latest_release": "plugin-v0.2.3",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "the ultimate vocal synthesizer - sing, speak, beatbox, and more"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/jamesondh/chimera-vocal-synth",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-12 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/jamesondh/chimera-vocal-synth"
+  },
+  {
+   "id": "walzer",
+   "name": "Walzer",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/DominikScholz/walzer",
+    "homepage": "https://dominikscholz.github.io/walzer/"
+   },
+   "summary": {
+    "en": "Live-coded audio synthesis (\"the three.js of audio\"): write songs in a few lines of JavaScript and play them in real time via a ~350 KB Rust/WASM engine.",
+    "zh-TW": "自稱「音訊界的 three.js」：用幾行 JavaScript 寫歌，透過約 350KB 的 Rust／WASM 引擎在瀏覽器或 app 即時播放"
+   },
+   "tasks": [
+    "dsp.synthesis"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 852,
+    "last_push": "2026-12-11",
+    "created_at": "2026-12-07",
+    "latest_release": null,
+    "archived": false,
+    "language": "TypeScript",
+    "license_detected": "MIT",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/DominikScholz/walzer",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-10 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/DominikScholz/walzer"
+  },
+  {
+   "id": "zllimiter",
+   "name": "ZL Limiter",
+   "kind": "plugin",
+   "source": {
+    "repo": "https://github.com/ZL-Audio/ZLLimiter",
+    "homepage": "https://zl-audio.github.io/plugins/zllimiter/"
+   },
+   "summary": {
+    "en": "Free, open-source cross-platform mastering limiter plugin (Windows, macOS, Linux) by ZL Audio.",
+    "zh-TW": "ZL Audio 開源免費跨平台母帶 limiter 外掛（Win／Mac／Linux），同系列另有 ZL Equalizer 與 ZL Compressor"
+   },
+   "tasks": [
+    "dsp.effects"
+   ],
+   "interfaces": [
+    "plugin"
+   ],
+   "license": {
+    "spdx": "AGPL-3.0",
+    "name": "AGPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 45,
+    "last_push": "2026-11-21",
+    "created_at": "2026-08-30",
+    "latest_release": "0.1.0",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "AGPL-3.0",
+    "description": "limiter plugin"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ZL-Audio/ZLLimiter",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-01 music-tech); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/ZL-Audio/ZLLimiter"
+  },
+  {
+   "id": "dsp-for-vibecoders",
+   "name": "DSP for Vibecoders",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/georgi/dsp-for-vibecoders"
+   },
+   "summary": {
+    "en": "Open-source 44-page handbook (PDF, LaTeX, Markdown) on engineering production-ready real-time audio software and DSP plugins with AI coding agents.",
+    "zh-TW": "《DSP for Vibecoders》開源手冊（44 頁 PDF／Markdown）：教你如何用 AI coding agent 寫出能上線的即時音訊軟體與外掛"
+   },
+   "tasks": [
+    "plugin.framework"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 150,
+    "last_push": "2026-12-07",
+    "created_at": "2026-12-07",
+    "latest_release": null,
+    "archived": false,
+    "language": "TeX",
+    "license_detected": "MIT",
+    "description": "DSP for Vibecoders: Engineering Real-Time Audio Software with AI Coding Agents (44-page manual, PDF + LaTeX + Markdown)"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/georgi/dsp-for-vibecoders",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-10 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "audio-dev",
+   "domains": [
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/georgi/dsp-for-vibecoders"
   }
  ]
 }
